@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Hackathon Finalist 2025",
+    "issuer": "Level Supermind",
+    "date": "2025",
+    "type": "Competition",
+    "description": "Finalist in Level Supermind Hackathon 2025, demonstrating exceptional problem-solving and development skills."
+  },
+  {
+    "id": 2,
+    "title": "Hackathon Finalist 2024",
+    "issuer": "Odoo Combat",
+    "date": "2024",
+    "type": "Competition",
+    "description": "Achieved finalist position in Odoo Combat Hackathon, showcasing expertise in enterprise application development."
+  },
+  {
+    "id": 3,
+    "title": "Postman API Testing",
+    "issuer": "Postman",
+    "date": "2024",
+    "type": "Certification",
+    "description": "Completed comprehensive API testing certification covering REST API design, testing strategies, and automation."
+  },
+  {
+    "id": 4,
+    "title": "SQL Database Management",
+    "issuer": "Online Platform",
+    "date": "2024",
+    "type": "Certification",
+    "description": "Advanced SQL certification covering database design, optimization, and complex query development."
+  },
+  {
+    "id": 5,
+    "title": "Git & GitHub",
+    "issuer": "GitHub",
+    "date": "2023",
+    "type": "Certification",
+    "description": "Version control certification covering Git workflows, branching strategies, and collaborative development."
+  },
+  {
+    "id": 6,
+    "title": "JavaScript Fundamentals",
+    "issuer": "Online Platform",
+    "date": "2023",
+    "type": "Certification",
+    "description": "Comprehensive JavaScript certification covering ES6+, async programming, and modern development practices."
+  }
+]

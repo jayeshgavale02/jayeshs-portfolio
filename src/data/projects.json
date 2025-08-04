@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Crime Activity Intelligence System",
+    "description": "A comprehensive crime reporting platform with role-based access control, real-time analytics, and secure REST APIs. Built with PHP, MySQL, and modern security practices.",
+    "image": "/src/assets/project-crime-system.jpg",
+    "technologies": ["HTML5", "CSS3","PHP", "MySQL", "REST APIs", "Bootstrap", "JavaScript"],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/jayeshgavale02/Crime-Activity-Intelligence.git",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "File Sharing Application",
+    "description": "Secure file sharing platform with password protection, file encryption, and activity logging. Built with Node.js, React, and MongoDB for scalable file management.",
+    "image": "/src/assets/project-file-sharing.jpg",
+    "technologies": ["Node.js", "React", "MongoDB", "Express.js"],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/jayeshgavale02/File-Sharing-App-Frontend.git",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Travel Booking System",
+    "description": "Full-stack travel booking platform with Razorpay payment integration, booking management, and user authentication. Features real-time availability and booking confirmation.",
+    "image": "/src/assets/notfount.png",
+    "technologies": ["PHP", "MYSQL", "Razorpay API", "HTML5", "CSS3"],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/jayeshgavale02/CODSOFT-TASK-2.git",
+    "featured": true
+  },
+   {
+    "id": 4,
+    "title": "TaskFlow Mini Project",
+    "description": "Personal task management app with drag-and-drop functionality, priority settings, and deadline tracking. Built with React and local storage.",
+    "image": "/src/assets/project-taskmanager.jpg",
+    "technologies": ["Java","Servlet", "JDBC", "JSP", "html", "Css","JavaScript", "Bootstrap"],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/jayeshgavale02/TaskFlow-Mini-Project.git",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "title": "Tribute Page",
+    "description": "Responsive tribute page showcasing modern web design principles with HTML5 and CSS3. Features smooth animations and mobile-first design approach.",
+    "image": "/src/assets/notfount.png",
+    "technologies": ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    "githubUrl": "https://github.com/jayeshgavale02/CODSOFT-TASK-1.git",
+    "featured": false
+  },
+ 
+  {
+    "id": 6,
+    "title": "Weather Dashboard",
+    "description": "Real-time weather application with location-based forecasts, weather maps, and detailed meteorological data using OpenWeather API.",
+    "image": "/src/assets/project-weather.jpg",
+    "technologies": ["React","JavaScript", "API Integration", "HTML5", "CSS3"],
+    "liveUrl": "https://reactjs-weather-app-jayesh-gavale.netlify.app/ ",
+    "githubUrl": "https://github.com/jayeshgavale02/React-Weather-App.git",
+    "featured": false
+  }
+]

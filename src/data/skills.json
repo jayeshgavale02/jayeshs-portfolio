@@ -1,0 +1,23 @@
+{
+  "frontend": [
+    "HTML5", "CSS3", "JavaScript", "TypeScript", "Bootstrap", "Angular", "ReactJS", "Material-UI", "Tailwind CSS"
+  ],
+  "backend": [
+    "Java", "Core Java", "OOPs", "Collections", "JDBC", "JSP", "Servlets", "PHP", "Node.js", "Express.js", "REST APIs", "Hibernate", "JPA"
+  ],
+  "frameworks": [
+    "Spring", "Spring Boot", "Spring Security", "Spring MVC", "Hibernate", "Express.js"
+  ],
+  "databases": [
+    "MySQL", "MongoDB", "PostgreSQL", "SQLite"
+  ],
+  "tools": [
+    "Maven", "Apache Tomcat", "Git", "GitHub", "Postman", "VS Code", "IntelliJ IDEA", "Eclipse"
+  ],
+  "cloud": [
+    "AWS", "Heroku", "Netlify", "Vercel"
+  ],
+  "others": [
+    "RESTful APIs", "JSON", "XML", "JWT", "OAuth", "Unit Testing", "Agile Methodology"
+  ]
+}
